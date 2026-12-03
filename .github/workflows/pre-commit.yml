@@ -37,7 +37,7 @@ jobs:
 
       - name: Terraform min/max versions
         id: minMax
-        uses: clowdhaus/terraform-min-max@5e40f8cf535d84fbd031571abd363ffd81dbfbfc # v3.0.1
+        uses: clowdhaus/terraform-min-max@18501296fea1a3e1fdc3f98f08ec317d5875061d # v3.0.2
         with:
           directory: ${{ matrix.directory }}
 
@@ -75,7 +75,7 @@ jobs:
 
       - name: Terraform min/max versions
         id: minMax
-        uses: clowdhaus/terraform-min-max@5e40f8cf535d84fbd031571abd363ffd81dbfbfc # v3.0.1
+        uses: clowdhaus/terraform-min-max@18501296fea1a3e1fdc3f98f08ec317d5875061d # v3.0.2
 
       - name: Pre-commit Terraform ${{ steps.minMax.outputs.maxVersion }}
         uses: ./pre-commit
